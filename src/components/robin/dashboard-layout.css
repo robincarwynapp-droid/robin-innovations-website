@@ -1,0 +1,73 @@
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.dashboard-slot {
+  grid-column: span var(--dashboard-span);
+  min-width: 0;
+  -webkit-touch-callout: none;
+}
+.dashboard-slot [data-dashboard-content] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.dashboard-slot [data-dashboard-widget] {
+  width: 100%;
+  min-width: 0;
+}
+[data-dashboard-custom] .dashboard-slot {
+  container-type: inline-size;
+}
+@container (max-width: 130px) {
+  [data-dashboard-content] :is([data-dashboard-widget], [data-robin-card]) {
+    padding-inline: 0.3rem;
+    font-size: 0.875rem;
+  }
+  [data-dashboard-content] h2 {
+    font-size: 1rem;
+    flex-wrap: wrap;
+  }
+  [data-dashboard-content] :is(button, a) {
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+[data-dashboard-editing] .dashboard-slot {
+  touch-action: none;
+  cursor: grab;
+  outline: 1px dashed var(--color-border);
+  border-radius: 0.65rem;
+}
+[data-dashboard-editing] .dashboard-slot:focus-visible {
+  outline: 2px solid var(--color-ring);
+}
+.dashboard-restore {
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.dashboard-keyboard-edit:focus-visible {
+  min-height: 44px;
+  border: 1px solid var(--color-border);
+  border-radius: 0.45rem;
+  background: var(--color-card);
+  color: var(--color-card-foreground);
+  padding-inline: 0.375rem;
+}
+[data-dashboard-drop] {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 1px;
+  border-radius: 0.65rem;
+}
+
+/* Edit-mode motion belongs to content, not the measured grid slot. */
+[data-dashboard-editing] .dashboard-slot { position: relative; }
+[data-dashboard-editing] .dashboard-slot > [data-dashboard-content] { animation: dashboard-wiggle .32s ease-in-out infinite alternate; }
+[data-dashboard-editing] .dashboard-slot:nth-child(even) > [data-dashboard-content] { animation-direction: alternate-reverse; }
+[data-dashboard-editing] [data-dashboard-dragging] { z-index: 30; }
+[data-dashboard-editing] [data-dashboard-dragging] > [data-dashboard-content] { animation: none; transform: translate3d(var(--dashboard-drag-x, 0px), var(--dashboard-drag-y, 0px), 0) scale(1.025); position: relative; z-index: 30; pointer-events: none; filter: drop-shadow(0 8px 10px #0006); transition: none; }
+@keyframes dashboard-wiggle { from { transform: rotate(-.65deg); } to { transform: rotate(.65deg); } }
+@media (prefers-reduced-motion: reduce) { [data-dashboard-editing] .dashboard-slot > [data-dashboard-content] { animation: none; } }
