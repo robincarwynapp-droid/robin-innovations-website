@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="280" viewBox="0 0 360 280">
+  <defs>
+    <path id="oak" d="M0 49C-4 30-7 27-18 20c-12-8-9-19 0-16-10-9-13-20-6-22 5-2 10 3 14 7-5-13-5-22 1-23 5-1 8 7 9 15C5-35 11-43 17-47c1 11-3 22-5 30 5-6 12-10 16-5 5 6-4 13-13 19 12-4 18-1 18 4 0 9-19 13-24 20-4 6-6 15-9 28Z"/>
+    <path id="maple" d="M0 44l-3-21-18 4 3-10-19-13 13-2-10-18 13 6 1-14L-7-9-4-36l7 7 7-15 4 23 12-8-2 16 18-3-13 17 11 4-20 17-17 4-3 18Z"/>
+    <path id="birch" d="M-3 45-5 26-16 22l2-4-12-11 5-2-10-13 7 2-3-15 6 3 4-15 6 5 13-17 3 12 8-3 1 10 7-3-1 13 6-3-2 11 5-1-5 11 3 2-10 11-5-1-10 6-4 18Z"/>
+    <g id="sprig"><path d="M0 39Q4 5 15-37" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 20Q-17 18-23 0 0 0 4 20ZM6 8Q25-17 36-13 30 12 6 8ZM10-5Q-14-7-16-24 1-25 10-5ZM12-15Q19-38 31-42 33-20 12-15ZM15-33Q8-48 19-58 23-47 15-33Z"/></g>
+  </defs>
+  <path fill="#363e30" d="M0 0h360v280H0z"/>
+  <use href="#oak" transform="translate(20 28) rotate(-38) scale(1.18)" fill="#43482f" color="#43482f"/>
+  <use href="#oak" transform="translate(20 308) rotate(-38) scale(1.18)" fill="#43482f" color="#43482f"/>
+  <use href="#oak" transform="translate(380 28) rotate(-38) scale(1.18)" fill="#43482f" color="#43482f"/>
+  <use href="#oak" transform="translate(380 308) rotate(-38) scale(1.18)" fill="#43482f" color="#43482f"/>
+  <use href="#maple" transform="translate(99 20) rotate(101) scale(0.95)" fill="#594c38" color="#594c38"/>
+  <use href="#maple" transform="translate(99 300) rotate(101) scale(0.95)" fill="#594c38" color="#594c38"/>
+  <use href="#sprig" transform="translate(151 43) rotate(-62) scale(1.2)" fill="#4b5138" color="#4b5138"/>
+  <use href="#sprig" transform="translate(151 323) rotate(-62) scale(1.2)" fill="#4b5138" color="#4b5138"/>
+  <use href="#birch" transform="translate(215 22) rotate(35) scale(1.03)" fill="#34352a" color="#34352a"/>
+  <use href="#birch" transform="translate(215 302) rotate(35) scale(1.03)" fill="#34352a" color="#34352a"/>
+  <use href="#oak" transform="translate(285 29) rotate(118) scale(1.28)" fill="#4b5138" color="#4b5138"/>
+  <use href="#oak" transform="translate(285 309) rotate(118) scale(1.28)" fill="#4b5138" color="#4b5138"/>
+  <use href="#maple" transform="translate(-7 51) rotate(-24) scale(1.1)" fill="#594c38" color="#594c38"/>
+  <use href="#maple" transform="translate(-7 331) rotate(-24) scale(1.1)" fill="#594c38" color="#594c38"/>
+  <use href="#maple" transform="translate(353 51) rotate(-24) scale(1.1)" fill="#594c38" color="#594c38"/>
+  <use href="#maple" transform="translate(353 331) rotate(-24) scale(1.1)" fill="#594c38" color="#594c38"/>
+  <use href="#sprig" transform="translate(50 90) rotate(36) scale(1.25)" fill="#34352a" color="#34352a"/>
+  <use href="#sprig" transform="translate(410 90) rotate(36) scale(1.25)" fill="#34352a" color="#34352a"/>
+  <use href="#oak" transform="translate(95 112) rotate(63) scale(1.2)" fill="#4b5138" color="#4b5138"/>
+  <use href="#birch" transform="translate(156 102) rotate(145) scale(1.04)" fill="#43482f" color="#43482f"/>
+  <use href="#maple" transform="translate(228 102) rotate(-25) scale(1.12)" fill="#594c38" color="#594c38"/>
+  <use href="#sprig" transform="translate(-56 102) rotate(-80) scale(1.24)" fill="#43482f" color="#43482f"/>
+  <use href="#sprig" transform="translate(304 102) rotate(-80) scale(1.24)" fill="#43482f" color="#43482f"/>
+  <use href="#birch" transform="translate(-7 112) rotate(60) scale(1.0)" fill="#34352a" color="#34352a"/>
+  <use href="#birch" transform="translate(353 112) rotate(60) scale(1.0)" fill="#34352a" color="#34352a"/>
+  <use href="#birch" transform="translate(12 148) rotate(127) scale(1.18)" fill="#4b5138" color="#4b5138"/>
+  <use href="#birch" transform="translate(372 148) rotate(127) scale(1.18)" fill="#4b5138" color="#4b5138"/>
+  <use href="#maple" transform="translate(61 172) rotate(-20) scale(1.04)" fill="#594c38" color="#594c38"/>
+  <use href="#maple" transform="translate(421 172) rotate(-20) scale(1.04)" fill="#594c38" color="#594c38"/>
+  <use href="#sprig" transform="translate(129 162) rotate(115) scale(0.9)" fill="#34352a" color="#34352a"/>
+  <use href="#oak" transform="translate(185 167) rotate(-52) scale(1.26)" fill="#4b5138" color="#4b5138"/>
+  <use href="#birch" transform="translate(249 157) rotate(-121) scale(0.98)" fill="#43482f" color="#43482f"/>
+  <use href="#maple" transform="translate(-53 172) rotate(70) scale(1.1)" fill="#34352a" color="#34352a"/>
+  <use href="#maple" transform="translate(307 172) rotate(70) scale(1.1)" fill="#34352a" color="#34352a"/>
+  <use href="#oak" transform="translate(-3 203) rotate(-56) scale(1.16)" fill="#4b5138" color="#4b5138"/>
+  <use href="#oak" transform="translate(357 203) rotate(-56) scale(1.16)" fill="#4b5138" color="#4b5138"/>
+  <use href="#sprig" transform="translate(38 -58) rotate(55) scale(1.22)" fill="#43482f" color="#43482f"/>
+  <use href="#sprig" transform="translate(38 222) rotate(55) scale(1.22)" fill="#43482f" color="#43482f"/>
+  <use href="#sprig" transform="translate(398 -58) rotate(55) scale(1.22)" fill="#43482f" color="#43482f"/>
+  <use href="#sprig" transform="translate(398 222) rotate(55) scale(1.22)" fill="#43482f" color="#43482f"/>
+  <use href="#birch" transform="translate(104 -49) rotate(-27) scale(1.09)" fill="#34352a" color="#34352a"/>
+  <use href="#birch" transform="translate(104 231) rotate(-27) scale(1.09)" fill="#34352a" color="#34352a"/>
+  <use href="#maple" transform="translate(157 -44) rotate(135) scale(1.12)" fill="#594c38" color="#594c38"/>
+  <use href="#maple" transform="translate(157 236) rotate(135) scale(1.12)" fill="#594c38" color="#594c38"/>
+  <use href="#sprig" transform="translate(216 -53) rotate(49) scale(1.15)" fill="#4b5138" color="#4b5138"/>
+  <use href="#sprig" transform="translate(216 227) rotate(49) scale(1.15)" fill="#4b5138" color="#4b5138"/>
+  <use href="#oak" transform="translate(281 -49) rotate(33) scale(1.07)" fill="#594c38" color="#594c38"/>
+  <use href="#oak" transform="translate(281 231) rotate(33) scale(1.07)" fill="#594c38" color="#594c38"/>
+  <use href="#birch" transform="translate(-32 -17) rotate(-140) scale(1.13)" fill="#43482f" color="#43482f"/>
+  <use href="#birch" transform="translate(-32 263) rotate(-140) scale(1.13)" fill="#43482f" color="#43482f"/>
+  <use href="#birch" transform="translate(328 -17) rotate(-140) scale(1.13)" fill="#43482f" color="#43482f"/>
+  <use href="#birch" transform="translate(328 263) rotate(-140) scale(1.13)" fill="#43482f" color="#43482f"/>
+  <use href="#oak" transform="translate(83 -1) rotate(-88) scale(1.02)" fill="#4b5138" color="#4b5138"/>
+  <use href="#oak" transform="translate(83 279) rotate(-88) scale(1.02)" fill="#4b5138" color="#4b5138"/>
+  <use href="#sprig" transform="translate(195 -5) rotate(64) scale(1)" fill="#43482f" color="#43482f"/>
+  <use href="#sprig" transform="translate(195 275) rotate(64) scale(1)" fill="#43482f" color="#43482f"/>
+</svg>

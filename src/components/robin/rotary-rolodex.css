@@ -1,0 +1,109 @@
+.rotary-rolodex {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24px;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.rotary-wheel {
+  --card-top: 78px;
+  --card-height: 170px;
+  position: relative;
+  padding-bottom: 24px;
+  overflow: hidden;
+  isolation: isolate;
+  touch-action: none;
+  user-select: none;
+}
+
+[data-rotary-professional] .rotary-wheel {
+  --card-height: clamp(300px, 100vw, 450px);
+}
+
+.rotary-pivot {
+  position: relative;
+  margin: var(--card-top) 7px 0;
+  z-index: 5;
+  transform-origin: 50% 100%;
+  will-change: transform;
+}
+.rotary-face {
+  min-height: var(--card-height);
+  border: 1px solid #9c9382;
+  border-radius: 7px 7px 3px 3px;
+  background: #fffaf0;
+  color: #182333;
+  box-shadow: 0 4px 12px #352b2033;
+}
+[data-rotary-professional] .rotary-face {
+  border: 0;
+}
+.rotary-face > .stone-card,
+.rotary-face > .robindex-redacted {
+  min-height: var(--card-height);
+  max-width: none;
+}
+.rotary-rail {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.rotary-rail button {
+  min-height: 15px;
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 600;
+  color: #182333;
+  background: #faf7ee;
+  border-radius: 3px;
+}
+.rotary-rail button:disabled {
+  color: #665e52;
+  font-weight: 400;
+}
+.rotary-rail button[aria-current] {
+  background: #ded5c3;
+  font-weight: 800;
+}
+.rotary-rail button:focus-visible,
+.rotary-wheel:focus-visible,
+.rotary-face:focus-visible {
+  outline: 2px solid #8c672c;
+  outline-offset: -2px;
+}
+
+.client-rotary-corner {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 34px;
+  height: 34px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+  background: #e6b83e;
+}
+.client-rotary-corner[data-status="paid"] {
+  background: #64875c;
+}
+
+.client-rotary-corner[data-status="overdue"] {
+  background: #a82e2e;
+}
+
+.rotary-rolodex[data-rotary-no-rail] { grid-template-columns: minmax(0, 1fr); }
+[data-rotary-no-rail] .rotary-wheel { touch-action: pan-x; }
+
+/* Only the top edge of each neighboring card is visible. */
+.rotary-neighbor {
+  position: absolute;
+  top: var(--card-top);
+  height: var(--card-top);
+  left: 7px;
+  right: 7px;
+  overflow: hidden;
+  border-radius: 8px;
+  pointer-events: none;
+  background: #fffaf0;
+  box-shadow: 0 3px 8px #0003;
+}
+.rotary-neighbor > .stone-card { max-width: none; }
+[data-rotary-professional] :is(.rotary-neighbor, .rotary-face) { background: transparent; }
